@@ -142,7 +142,7 @@ cp .env.example .env
 uv run uvicorn main:app --reload --port 8000
 ```
 
-<!-- Open **http://localhost:8000** — startup logs confirm indexing: -->
+Live demo **[https://rag-chatbot-1-5uuz.onrender.com]** — startup logs confirm indexing:
 
 ```text
 [loader] loaded 3 file(s) from ./docs
